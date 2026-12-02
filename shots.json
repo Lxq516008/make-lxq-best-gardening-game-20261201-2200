@@ -1,0 +1,6 @@
+[
+  { "name": "1-summer-watering.jpg", "query": "?shot=cover&seed=3" },
+  { "name": "2-autumn-harvest.jpg", "query": "?shot=harvest&seed=3" },
+  { "name": "3-spring-rain.jpg", "query": "?shot=rain&seed=3" },
+  { "name": "4-fair-cart.jpg", "query": "?shot=market&seed=3" }
+]
